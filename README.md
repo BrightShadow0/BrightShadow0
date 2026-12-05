@@ -96,3 +96,14 @@ me = Sheldon()
   <a href="https://www.linkedin.com/in/sheldon-menezes"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="https://github.com/BrightShadow0/BrightShadow0"><img src="https://img.shields.io/badge/GitHub-Overview-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
+
+
+---
+
+<h2 align="center">Contribution Snake</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrightShadow0/BrightShadow0/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/BrightShadow0/BrightShadow0/output/github-contribution-grid-snake.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/BrightShadow0/BrightShadow0/output/github-contribution-grid-snake.svg">
+</picture>
