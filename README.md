@@ -45,9 +45,18 @@ me = Sheldon()
 <h2 align="center">Current Focus</h2>
 
 - Working on: Prompt Injection Playground, a web app to test LLM defenses
-- Learning: FastAPI, LLM security, building from scratch
+- Learning: LLM security and agent attacks
 - Ask me about: web apps, prompt injection, breadboard electronics
 - Goal: Keep shipping
+
+---
+
+<h2 align="center">Involvement</h2>
+
+- R&D executive at MPSTME ACM: wrote the Web Development study guide for ACM's PFE event
+- R&D head at CSI MPSTME: volunteered at Qiskit Fall Fest 2026
+- Kiroween 2026 hackathon, solo: built Specter Engine, a puzzle game engine in plain JavaScript
+- Agentware hackathon, in a team of three
 
 ---
 
@@ -59,13 +68,21 @@ me = Sheldon()
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
 <br>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black">
+<img src="https://img.shields.io/badge/three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white">
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white">
+<br>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white">
 <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white">
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white">
 <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white">
 <br>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white">
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+<br>
 <img src="https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white">
 <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white">
 </div>
@@ -78,7 +95,7 @@ me = Sheldon()
 
 | Project | Stack | What it is |
 |---|---|---|
-| [Portfolio](https://github.com/BrightShadow0/Portfolio) | HTML, CSS, JS | My site, with classic, story and terminal modes |
+| [Portfolio](https://github.com/BrightShadow0/Portfolio) | HTML, CSS, JS | My site, with classic and terminal modes |
 | [LifeFlow](https://github.com/BrightShadow0/LifeFlow) | JavaScript | Personal workspace and planner |
 | [Kiroween-26-BrightShadow](https://github.com/BrightShadow0/Kiroween-26-BrightShadow) | JavaScript | Specter Engine, a puzzle-progression game engine |
 | [WINDLAB](https://github.com/BrightShadow0/WINDLAB) | JavaScript | Interactive 3D wind-turbine simulator |
